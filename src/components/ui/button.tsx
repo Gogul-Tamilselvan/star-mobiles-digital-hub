@@ -9,14 +9,14 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_hsl(150_80%_45%/0.3)] hover:shadow-lg",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_hsl(195_90%_50%/0.3)] hover:shadow-lg",
         destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
         outline: "border border-border bg-transparent hover:bg-secondary hover:text-secondary-foreground",
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-secondary hover:text-secondary-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        hero: "bg-gradient-to-r from-[hsl(150,80%,45%)] to-[hsl(170,80%,40%)] text-[hsl(222,30%,6%)] shadow-[0_0_40px_hsl(150_80%_45%/0.3)] hover:shadow-[0_20px_60px_hsl(0_0%_0%/0.5)] transform hover:scale-105 font-bold",
-        glass: "bg-[hsl(222,25%,10%/0.7)] backdrop-blur-[20px] border border-[hsl(150,80%,45%/0.1)] text-foreground hover:bg-muted/50",
+        hero: "bg-gradient-to-r from-[hsl(195,90%,50%)] to-[hsl(210,90%,60%)] text-[hsl(222,30%,6%)] shadow-[0_0_40px_hsl(195_90%_50%/0.3)] hover:shadow-[0_20px_60px_hsl(0_0%_0%/0.5)] transform hover:scale-105 font-bold",
+        glass: "bg-[hsl(222,25%,10%/0.7)] backdrop-blur-[20px] border border-[hsl(195,90%,50%/0.1)] text-foreground hover:bg-muted/50",
       },
       size: {
         default: "h-11 px-6 py-2",
