@@ -30,14 +30,14 @@ const WhyUs = () => {
     {
       icon: HeartHandshake,
       title: 'Customer First',
-      description: '5000+ satisfied customers. We prioritize quality and customer satisfaction.',
+      description: '500+ satisfied customers. We prioritize quality and customer satisfaction.',
     },
   ];
 
   const stats = [
-    { value: '5000+', label: 'Happy Customers' },
-    { value: '10+', label: 'Years Experience' },
-    { value: '50K+', label: 'Repairs Done' },
+    { value: '500+', label: 'Happy Customers' },
+    { value: '5+', label: 'Years Experience' },
+    { value: '7K+', label: 'Repairs Done' },
     { value: '99%', label: 'Satisfaction Rate' },
   ];
 
