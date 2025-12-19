@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-https://starmobiles.vercel.app/mobile-repair-shop
-https://starmobiles.vercel.app/iphone-repair-service
-https://starmobiles.vercel.app/star-mobiles
 
+  <url>
+    <loc>https://starmobiles.vercel.app/mobile-repair-shop</loc>
+  </url>
+
+  <url>
+    <loc>https://starmobiles.vercel.app/iphone-repair-service</loc>
+  </url>
+
+  <url>
+    <loc>https://starmobiles.vercel.app/star-mobiles</loc>
+  </url>
 
 </urlset>
