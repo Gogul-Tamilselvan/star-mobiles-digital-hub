@@ -1,0 +1,98 @@
+import { Phone, MapPin, FileText, Zap, Shield, Clock } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+
+const Hero = () => {
+  const highlights = [
+    { icon: Zap, text: 'Fast Repairs' },
+    { icon: Shield, text: 'Genuine Parts' },
+    { icon: Clock, text: 'Same Day Service' },
+  ];
+
+  return (
+    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+      {/* Background Effects */}
+      <div className="absolute inset-0 bg-gradient-dark" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-glow opacity-50 blur-3xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gradient-glow opacity-30 blur-3xl" />
+      
+      {/* Grid Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="w-full h-full" style={{
+          backgroundImage: 'linear-gradient(hsl(150 80% 45% / 0.3) 1px, transparent 1px), linear-gradient(90deg, hsl(150 80% 45% / 0.3) 1px, transparent 1px)',
+          backgroundSize: '50px 50px'
+        }} />
+      </div>
+
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="max-w-4xl mx-auto text-center">
+          {/* Badge */}
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 animate-fade-in">
+            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            <span className="text-sm text-muted-foreground">Trusted by 5000+ Customers</span>
+          </div>
+
+          {/* Main Headline */}
+          <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-slide-up">
+            Your Trusted{' '}
+            <span className="text-gradient">Mobile Sales</span>
+            <br />& Repair Center
+          </h1>
+
+          {/* Subheadline */}
+          <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto animate-slide-up" style={{ animationDelay: '0.1s' }}>
+            Expert mobile repairs, genuine accessories, and top-quality electronics — all under one roof. Fast, reliable, and affordable.
+          </p>
+
+          {/* Highlights */}
+          <div className="flex flex-wrap justify-center gap-6 mb-10 animate-slide-up" style={{ animationDelay: '0.2s' }}>
+            {highlights.map((item, index) => (
+              <div key={index} className="flex items-center gap-2 text-muted-foreground">
+                <item.icon className="w-5 h-5 text-primary" />
+                <span className="text-sm font-medium">{item.text}</span>
+              </div>
+            ))}
+          </div>
+
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.3s' }}>
+            <a href="tel:+1234567890">
+              <Button variant="hero" size="lg" className="w-full sm:w-auto">
+                <Phone className="w-5 h-5" />
+                Call Now
+              </Button>
+            </a>
+            <a href="#contact">
+              <Button variant="glass" size="lg" className="w-full sm:w-auto">
+                <MapPin className="w-5 h-5" />
+                Visit Store
+              </Button>
+            </a>
+            <a href="#services">
+              <Button variant="outline" size="lg" className="w-full sm:w-auto">
+                <FileText className="w-5 h-5" />
+                Get Repair Quote
+              </Button>
+            </a>
+          </div>
+
+          {/* Service Pills */}
+          <div className="mt-16 flex flex-wrap justify-center gap-3 animate-fade-in" style={{ animationDelay: '0.5s' }}>
+            {['Sales', 'Repair', 'IC Repair', 'Accessories', 'Computer Parts'].map((service) => (
+              <span
+                key={service}
+                className="px-4 py-2 rounded-full bg-secondary text-secondary-foreground text-sm font-medium hover:bg-primary hover:text-primary-foreground transition-all duration-300 cursor-pointer"
+              >
+                {service}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Gradient */}
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
+    </section>
+  );
+};
+
+export default Hero;
