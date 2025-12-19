@@ -40,7 +40,7 @@ const Developer = () => {
           </div>
           
           <a 
-            href="https://wa.me/918098960098?text=Hi! I saw the Star Mobiles website and I'm interested in getting a website for my business."
+            href="https://wa.me/918807180098?text=Hi! I saw the Star Mobiles website and I'm interested in getting a website for my business."
             target="_blank"
             rel="noopener noreferrer"
             className="animate-fade-in inline-block"
