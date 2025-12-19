@@ -27,22 +27,22 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Call Us',
-      value: '+91 98765 43210',
-      link: 'tel:+919876543210',
+      value: '+91 80989 60098',
+      link: 'tel:+918098960098',
       description: 'Available 10 AM - 9 PM',
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp',
-      value: '+91 98765 43210',
-      link: 'https://wa.me/919876543210',
+      value: '+91 80989 60098',
+      link: 'https://wa.me/918098960098',
       description: 'Quick response guaranteed',
     },
     {
       icon: Mail,
       title: 'Email',
-      value: 'info@starmobiles.com',
-      link: 'mailto:info@starmobiles.com',
+      value: 'starmobilesvadaseri@gmail.com',
+      link: 'mailto:starmobilesvadaseri@gmail.com',
       description: 'We reply within 24 hours',
     },
     {
@@ -61,7 +61,7 @@ const Contact = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+          <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4 animate-fade-in">
             Contact Us
           </span>
           <h2 className="font-display text-3xl md:text-5xl font-bold mb-4">
@@ -75,51 +75,51 @@ const Contact = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Contact Form */}
           <div className="order-2 lg:order-1">
-            <div className="p-8 rounded-2xl bg-card border border-border">
+            <div className="p-8 rounded-2xl bg-card border border-border hover:border-primary/20 transition-all duration-500">
               <h3 className="font-display text-2xl font-bold mb-6">
                 Request a Repair Quote
               </h3>
               
               <form onSubmit={handleSubmit} className="space-y-5">
-                <div>
+                <div className="transform transition-all duration-300 hover:translate-x-1">
                   <Input
                     placeholder="Your Name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     required
-                    className="bg-secondary border-border focus:border-primary"
+                    className="bg-secondary border-border focus:border-primary transition-all duration-300"
                   />
                 </div>
-                <div>
+                <div className="transform transition-all duration-300 hover:translate-x-1">
                   <Input
                     type="tel"
                     placeholder="Phone Number"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     required
-                    className="bg-secondary border-border focus:border-primary"
+                    className="bg-secondary border-border focus:border-primary transition-all duration-300"
                   />
                 </div>
-                <div>
+                <div className="transform transition-all duration-300 hover:translate-x-1">
                   <Input
                     placeholder="Device Model (e.g., iPhone 14, Samsung S23)"
                     value={formData.device}
                     onChange={(e) => setFormData({ ...formData, device: e.target.value })}
                     required
-                    className="bg-secondary border-border focus:border-primary"
+                    className="bg-secondary border-border focus:border-primary transition-all duration-300"
                   />
                 </div>
-                <div>
+                <div className="transform transition-all duration-300 hover:translate-x-1">
                   <Textarea
                     placeholder="Describe the issue..."
                     value={formData.issue}
                     onChange={(e) => setFormData({ ...formData, issue: e.target.value })}
                     required
                     rows={4}
-                    className="bg-secondary border-border focus:border-primary resize-none"
+                    className="bg-secondary border-border focus:border-primary resize-none transition-all duration-300"
                   />
                 </div>
-                <Button type="submit" variant="hero" size="lg" className="w-full">
+                <Button type="submit" variant="hero" size="lg" className="w-full transition-all duration-300 hover:scale-[1.02] hover:shadow-glow">
                   <Send className="w-5 h-5" />
                   Submit Request
                 </Button>
@@ -134,20 +134,21 @@ const Contact = () => {
               {contactInfo.map((info, index) => (
                 <div
                   key={index}
-                  className="p-5 rounded-xl bg-card border border-border hover:border-primary/50 transition-all duration-300 group"
+                  className="p-5 rounded-xl bg-card border border-border hover:border-primary/50 transition-all duration-300 group hover:scale-[1.02]"
+                  style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                    <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
                       <info.icon className="w-5 h-5 text-primary" />
                     </div>
                     <div>
                       <h4 className="font-semibold text-sm text-muted-foreground mb-1">{info.title}</h4>
                       {info.link ? (
-                        <a href={info.link} className="text-foreground hover:text-primary transition-colors font-medium">
+                        <a href={info.link} className="text-foreground hover:text-primary transition-colors duration-300 font-medium text-sm">
                           {info.value}
                         </a>
                       ) : (
-                        <span className="font-medium">{info.value}</span>
+                        <span className="font-medium text-sm">{info.value}</span>
                       )}
                       <p className="text-xs text-muted-foreground mt-1">{info.description}</p>
                     </div>
@@ -157,27 +158,27 @@ const Contact = () => {
             </div>
 
             {/* Address */}
-            <div className="p-6 rounded-xl bg-card border border-border">
+            <div className="p-6 rounded-xl bg-card border border-border hover:border-primary/30 transition-all duration-300 group">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div>
                   <h4 className="font-display text-lg font-semibold mb-2">Visit Our Store</h4>
                   <p className="text-muted-foreground leading-relaxed">
                     Star Mobiles<br />
-                    123 Mobile Market, Main Road<br />
-                    Near City Center, Mumbai - 400001<br />
-                    Maharashtra, India
+                    Vadaseri, Nagercoil<br />
+                    Kanyakumari District<br />
+                    Tamil Nadu, India
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* Map Placeholder */}
-            <div className="rounded-xl overflow-hidden border border-border h-[250px] relative bg-card">
+            {/* Map */}
+            <div className="rounded-xl overflow-hidden border border-border h-[250px] relative bg-card hover:border-primary/30 transition-all duration-300">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.0!2d72.8777!3d19.0760!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA0JzMzLjYiTiA3MsKwNTInMzkuNyJF!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1000!2d79.38288699835334!3d10.566980736449583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDM0JzAxLjEiTiA3OcKwMjInNTguNCJF!5e0!3m2!1sen!2sin!4v1234567890"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
