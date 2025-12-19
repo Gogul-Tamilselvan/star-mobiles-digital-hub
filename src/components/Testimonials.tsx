@@ -42,6 +42,24 @@ const Testimonials = () => {
       content: 'Excellent customer service! They explained everything clearly and my phone works like new. Thank you Star Mobiles!',
       rating: 5,
     },
+    {
+      name: 'Arun Prakash',
+      role: 'Software Engineer',
+      content: 'Quick turnaround time for my Samsung repair. They were transparent about the issue and cost. Highly professional team!',
+      rating: 5,
+    },
+    {
+      name: 'Kavitha Rajan',
+      role: 'Bank Employee',
+      content: 'I bought a refurbished phone from here and it works perfectly. Great value for money and trustworthy service.',
+      rating: 5,
+    },
+    {
+      name: 'Vijayakumar Natarajan',
+      role: 'Entrepreneur',
+      content: 'Been coming here for 3 years. They handle all my business phones and never disappoint. Reliable and affordable!',
+      rating: 5,
+    },
   ];
 
   const itemsPerView = 2;

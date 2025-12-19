@@ -15,7 +15,7 @@
     --popover: 222 25% 10%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 150 80% 45%;
+    --primary: 195 90% 50%;
     --primary-foreground: 222 30% 6%;
 
     --secondary: 222 20% 15%;
@@ -24,7 +24,7 @@
     --muted: 222 20% 18%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 150 80% 45%;
+    --accent: 195 90% 50%;
     --accent-foreground: 222 30% 6%;
 
     --destructive: 0 84% 60%;
@@ -32,31 +32,31 @@
 
     --border: 222 20% 18%;
     --input: 222 20% 18%;
-    --ring: 150 80% 45%;
+    --ring: 195 90% 50%;
 
     --radius: 0.75rem;
 
     /* Custom tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(150 80% 45%), hsl(170 80% 40%));
+    --gradient-primary: linear-gradient(135deg, hsl(195 90% 50%), hsl(210 90% 60%));
     --gradient-dark: linear-gradient(180deg, hsl(222 30% 8%), hsl(222 30% 4%));
     --gradient-card: linear-gradient(145deg, hsl(222 25% 12%), hsl(222 25% 8%));
-    --gradient-glow: radial-gradient(ellipse at center, hsl(150 80% 45% / 0.15), transparent 70%);
+    --gradient-glow: radial-gradient(ellipse at center, hsl(195 90% 50% / 0.15), transparent 70%);
     
-    --shadow-glow: 0 0 40px hsl(150 80% 45% / 0.3);
+    --shadow-glow: 0 0 40px hsl(195 90% 50% / 0.3);
     --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.4);
     --shadow-elevated: 0 20px 60px hsl(0 0% 0% / 0.5);
     
     --glass-bg: hsl(222 25% 10% / 0.7);
-    --glass-border: hsl(150 80% 45% / 0.1);
+    --glass-border: hsl(195 90% 50% / 0.1);
 
     --sidebar-background: 222 30% 6%;
     --sidebar-foreground: 210 40% 98%;
-    --sidebar-primary: 150 80% 45%;
+    --sidebar-primary: 195 90% 50%;
     --sidebar-primary-foreground: 222 30% 6%;
     --sidebar-accent: 222 20% 15%;
     --sidebar-accent-foreground: 210 40% 98%;
     --sidebar-border: 222 20% 18%;
-    --sidebar-ring: 150 80% 45%;
+    --sidebar-ring: 195 90% 50%;
   }
 }
 
@@ -142,8 +142,8 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px hsl(150 80% 45% / 0.3); }
-  50% { box-shadow: 0 0 40px hsl(150 80% 45% / 0.5); }
+  0%, 100% { box-shadow: 0 0 20px hsl(195 90% 50% / 0.3); }
+  50% { box-shadow: 0 0 40px hsl(195 90% 50% / 0.5); }
 }
 
 @keyframes slide-up {
@@ -171,5 +171,5 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(150 80% 45%);
+  background: hsl(195 90% 50%);
 }
