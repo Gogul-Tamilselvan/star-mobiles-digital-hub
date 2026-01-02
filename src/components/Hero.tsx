@@ -61,7 +61,7 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.3s' }}>
-            <a href="tel:+918098960098">
+            <a href="tel:+918098960554">
               <Button variant="hero" size="lg" className="w-full sm:w-auto transition-all duration-500 hover:scale-105 hover:shadow-glow">
                 <Phone className="w-5 h-5" />
                 Call Now
