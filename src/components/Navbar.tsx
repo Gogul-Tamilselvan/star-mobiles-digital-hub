@@ -71,7 +71,7 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
-              <a href="tel:+918098960098" className="mt-2">
+              <a href="tel:+918098960554" className="mt-2">
                 <Button variant="hero" size="default" className="w-full">
                   <Phone className="w-4 h-4" />
                   Call Now
