@@ -6,15 +6,15 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Call Us',
-      value: '+91 80989 60098',
-      link: 'tel:+918098960098',
+      value: '+91 8098960554',
+      link: 'tel:+918098960554',
       description: 'Available 10 AM - 9 PM',
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp',
-      value: '+91 80989 60098',
-      link: 'https://wa.me/918098960098',
+      value: '+91 8098960554',
+      link: 'https://wa.me/918098960554',
       description: 'Quick response guaranteed',
     },
     {
